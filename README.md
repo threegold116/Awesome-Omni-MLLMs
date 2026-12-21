@@ -56,6 +56,7 @@ For more details, please refer to the paper: [From Specific-MLLMs to Omni-MLLMs:
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=threegold116.Awesome-Omni-MLLMs)
 
+- 2026/12/21 Added 12 entries to [Omni-modal Agent Frameworks](#omni-modal-agent-frameworks), including InternLM-XComposer2.5-OmniLive and Qwen-Live-Harness 📚.
 - 2026/12/21 Added [Light-Omni](https://github.com/threegold116/Awesome-Omni-MLLMs/issues/4) to Multi-branch Continuous Omni-MLLMs, [Agent-Omni](https://github.com/threegold116/Awesome-Omni-MLLMs/pull/5) to the new [Omni-modal Agent Frameworks](#omni-modal-agent-frameworks) section, and [AICC Bench](https://github.com/threegold116/Awesome-Omni-MLLMs/pull/6) to Audio Understanding Benchmark 📚.
 - 2026/10/13 Audited code, model, and data releases; refreshed resource fields for 49 entries and corrected mismatched paper/resource links. See the [release audit](docs/resource-release-audit-2026-10-13.json).
 - 2026/10/13 Completed six rounds of related-work and reference tracing, adding 17 further papers (13 model/method entries and 6 benchmark entries). See the [search record](docs/literature-search-2026-10-13.json) for sources and classification decisions 📚.
@@ -299,11 +300,25 @@ This reading list will be updated periodically. For other suggestions, feel free
 
 # 🤖Omni-modal Agent Frameworks
 
-These frameworks coordinate specialized models or agents at inference time. A controller assigns subtasks across modalities and combines the results into a final response. The table shows the capabilities of the complete system.
+**Omni-modal Agent Frameworks** coordinate specialized models, tools, or agents at inference time to process two or more non-linguistic modalities. They can plan subtasks, invoke tools, retrieve information from memory, or combine evidence from multiple agents.
+
+Each row describes the complete system. We count synthesized speech, images, and video as generation, and segmentation masks as understanding outputs.
 
 | Title | Venue | Date | Code | Modalities | Cross(Omni)-modal<br>Understanding | Cross(Omni)-modal<br>Generation |
 | :---- | :---: | :--: | :--: | :--------: | :-------------------------------: | :----------------------------: |
+| [**ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration**](https://arxiv.org/abs/2612.10424) | arXiv | 2026-12-07 | [GitHub](https://github.com/KD-TAO/ParaOmniAgent) | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
+| [**Efficient Agentic Audio-Visual Question Answering through Toolset Pruning and Modality Consolidation**](https://arxiv.org/abs/2610.38960) | arXiv | 2026-10-28 | -- | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
+| [**Qwen-Live-Harness**](https://arxiv.org/abs/2609.25611)<br>Qwen3.8-Omni, §7.3 | arXiv | 2026-09-22 | [GitHub](https://github.com/QwenLM/Qwen-Live-Harness) | Visual/Audio/Text<br>➜Text/Audio | ✅ | ✅ |
+| [**Orchestra-o1: Omnimodal Agent Orchestration**](https://arxiv.org/abs/2606.13707) | arXiv | 2026-06-10 | [GitHub](https://github.com/zfkarl/Orchestra-o1)<br>[Model](https://huggingface.co/Karl28/Orchestra-o1-8B) | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
+| [**Agentic Active Omni-Modal Perception for Multi-Hop Audio-Visual Reasoning**](https://arxiv.org/abs/2605.28192)<br>AOP-Agent | arXiv | 2026-05-27 | -- | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
+| [**MAR3: Multi-Agent Recognition, Reasoning, and Reflection for Reference Audio-Visual Segmentation**](https://arxiv.org/abs/2603.27706) | ACM MM | 2026-03-29 | -- | Visual/Audio/Text<br>➜Segmentation masks | ✅ | ❌ |
+| [**A Versatile Multimodal Agent for Multimedia Content Generation**](https://arxiv.org/abs/2601.03250)<br>MultiMedia-Agent | arXiv | 2026-01-06 | -- | Visual/Audio/Text<br>➜Text/Visual/Audio | ✅ | ✅ |
+| [**Active Perception Agent for Omnimodal Audio-Video Understanding**](https://arxiv.org/abs/2512.23646)<br>OmniAgent | arXiv | 2025-12-29 | [GitHub](https://github.com/KD-TAO/OmniAgent) | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
 | [**Agent-Omni: Test-Time Multimodal Reasoning via Model Coordination for Understanding Anything**](https://arxiv.org/abs/2511.02834) <br> | arXiv | 2025-11-04 | [GitHub](https://github.com/huawei-lin/Agent-Omni) | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
+| [**XGC-AVis: Towards Audio-Visual Content Understanding with a Multi-Agent Collaborative System**](https://arxiv.org/abs/2509.23251) | arXiv | 2025-09-27 | [GitHub](https://github.com/charlotte9524/XGC-AVis) | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
+| [**MAGNET: A Multi-agent Framework for Finding Audio-Visual Needles by Reasoning over Multi-Video Haystacks**](https://arxiv.org/abs/2506.07016) | NeurIPS | 2025-06-08 | [GitHub](https://github.com/schowdhury671/magnet) | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
+| [**InternLM-XComposer2.5-OmniLive: A Comprehensive Multimodal System for Long-term Streaming Video and Audio Interactions**](https://arxiv.org/abs/2412.09596) | arXiv | 2024-12-12 | [GitHub](https://github.com/InternLM/InternLM-XComposer/tree/main/InternLM-XComposer-2.5-OmniLive)<br>[Model](https://huggingface.co/internlm/internlm-xcomposer2d5-ol-7b) | Visual/Audio/Text<br>➜Text/Audio (TTS) | ✅ | ✅ |
+| [**HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face**](https://arxiv.org/abs/2303.17580) | NeurIPS | 2023-03-30 | [GitHub](https://github.com/microsoft/JARVIS) | Visual/Audio/Text<br>➜Text/Visual/Audio | ✅ | ✅ |
 
 # 🧪Cross-Modality Benchmark
 
