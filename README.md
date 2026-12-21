@@ -56,6 +56,7 @@ For more details, please refer to the paper: [From Specific-MLLMs to Omni-MLLMs:
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=threegold116.Awesome-Omni-MLLMs)
 
+- 2026/12/21 Added [Light-Omni](https://github.com/threegold116/Awesome-Omni-MLLMs/issues/4) to Multi-branch Continuous Omni-MLLMs, [Agent-Omni](https://github.com/threegold116/Awesome-Omni-MLLMs/pull/5) to the new [Omni-modal Agent Frameworks](#omni-modal-agent-frameworks) section, and [AICC Bench](https://github.com/threegold116/Awesome-Omni-MLLMs/pull/6) to Audio Understanding Benchmark 📚.
 - 2026/10/13 Audited code, model, and data releases; refreshed resource fields for 49 entries and corrected mismatched paper/resource links. See the [release audit](docs/resource-release-audit-2026-10-13.json).
 - 2026/10/13 Completed six rounds of related-work and reference tracing, adding 17 further papers (13 model/method entries and 6 benchmark entries). See the [search record](docs/literature-search-2026-10-13.json) for sources and classification decisions 📚.
 - 2026/10/13 Added 16 papers identified through reference tracing: 9 within the six-month window and 7 earlier related works, including omni-modal interaction, captioning, spatial audio, world/action models, and benchmarks 📚.
@@ -83,6 +84,7 @@ This reading list will be updated periodically. For other suggestions, feel free
   - [🌲Uni-branch Continuous Omni-MLLMs](#uni-branch-continuous-omni-mllms)
   - [🧩Diserect Omni-MLLMs](#diserect-omni-mllms)
   - [🔀Hybrid Omni-MLLMs](#hybrid-omni-mllms)
+- [🤖Omni-modal Agent Frameworks](#omni-modal-agent-frameworks)
 - [🧪Cross-Modality Benchmark](#cross-modality-benchmark)
   - [📊Comprehensive Understanding Benchmark](#comprehensive-understanding-benchmark)
   - [📉Down-Streaming Understanding Benchmark](#down-streaming-understanding-benchmark)
@@ -92,7 +94,7 @@ This reading list will be updated periodically. For other suggestions, feel free
 
 # 🧠Awesome Omni-MLLMs
 
-Omni-MLLM: The MLLMs which can handle more than 2 extra-linguistic modalities.
+**Omni-MLLMs** are multimodal large language models that can process two or more non-linguistic modalities within a unified model.
 
 ## 🌿Multi-branch Continuous Omni-MLLMs
 
@@ -105,6 +107,7 @@ Omni-MLLM: The MLLMs which can handle more than 2 extra-linguistic modalities.
 | ![Star](https://img.shields.io/github/stars/TaoLiveAIGC/TLive-Omni.svg?style=social&label=Star) <br> [**TLive-Omni: An Omni-Modal Understanding Model for E-Commerce Live Streaming**](https://arxiv.org/abs/2608.20958) <br> | arXiv | 2026-08-21 | [Github](https://github.com/TaoLiveAIGC/TLive-Omni) | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
 | [**Listen, See and Track: Spatio-Temporal Audio-Visual Sound Event Reasoning for Omni-Modal Language Models**](https://arxiv.org/abs/2608.09435) <br> | arXiv | 2026-08-10 | -- | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
 | ![Star](https://img.shields.io/github/stars/NJU-LINK/AVSCap.svg?style=social&label=Star) <br> [**AVSCap: Orchestrating Audio-Visual Synergy for Omni-modal Video Captioning**](https://arxiv.org/abs/2607.12820) <br> | arXiv | 2026-07-14 | [Github](https://github.com/NJU-LINK/AVSCap) | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
+| ![Star](https://img.shields.io/github/stars/Clare-Nie/Light-Omni.svg?style=social&label=Star) <br> [**Light-Omni: Reflex over Reasoning in Agentic Video Understanding with Long-Term Memory**](https://arxiv.org/abs/2607.05511) <br> | arXiv | 2026-07-06 | [GitHub](https://github.com/Clare-Nie/Light-Omni)<br>[Hugging Face](https://huggingface.co/ClareNie/Light-Omni) (model) | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
 | ![Star](https://img.shields.io/github/stars/dieKarotte/Spatial-Omni.svg?style=social&label=Star) <br> [**Spatial-Omni: Spatial Audio Understanding Integration in Multimodal LLMs via FOA Encoding**](https://arxiv.org/abs/2606.10738) <br> | arXiv | 2026-06-09 | [Github](https://github.com/dieKarotte/Spatial-Omni) | Visual/Audio/Spatial-Audio/Text<br>➜Text | ✅ | ❌ |
 | [**DuplexOmni: Real-Time Listening, Seeing, Thinking, and Speaking for Full-Duplex Interaction**](https://arxiv.org/abs/2606.09186) <br> | arXiv | 2026-06-08 | [Github](https://github.com/MuyeHuang/DuplexOmni)<br>[Huggingface](https://huggingface.co/MuyeHuang/DuplexOmni) (model)<br>[Huggingface](https://huggingface.co/datasets/MuyeHuang/DuplexOmni-Data) (data metadata + shard) | Visual/Audio/Text<br>➜Text/Audio | ✅ | ✅ |
 | ![Star](https://img.shields.io/github/stars/NJU-LINK/OmniCap-IF.svg?style=social&label=Star) <br> [**OmniCap-IF: Benchmarking and Improving Instruction Following Abilities for Omni-Video Captioning**](https://arxiv.org/abs/2606.08572) <br> | arXiv | 2026-06-07 | [Github](https://github.com/NJU-LINK/OmniCap-IF) | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
@@ -293,6 +296,14 @@ Omni-MLLM: The MLLMs which can handle more than 2 extra-linguistic modalities.
 | ![Star](https://img.shields.io/github/stars/emova-ollm/EMOVA.svg?style=social&label=Star) <br>[**EMOVA: Empowering Language Models to See, Hear and Speak with Vivid Emotions**](https://arxiv.org/pdf/2409.18042) <br> |  CVPR   | 2024-09-26 |        [Github](https://github.com/emova-ollm/EMOVA)         |  Visual/Audio/Text<br>➜Text/Audio  |                 ✅                  |                ✅                |
 | [**Grounding Multimodal Large Language Models in Actions**](https://arxiv.org/pdf/2406.07904) <br> | NeurIPS | 2024-06-12 |                              -                               | Visual/Action/Text<br>➜Text/Action |                 ✅                  |                ✅                |
 | ![Star](https://img.shields.io/github/stars/embodied-generalist/embodied-generalist.svg?style=social&label=Star) <br> [**An Embodied Generalist Agent in 3D World**](https://arxiv.org/pdf/2311.12871) <br> |  ICML   | 2023-11-18 | [Github](https://github.com/embodied-generalist/embodied-generalist) |   Visual/3D/Action/<br>Text➜Text   |                 ✅                  |                ❌                |
+
+# 🤖Omni-modal Agent Frameworks
+
+These frameworks coordinate specialized models or agents at inference time. A controller assigns subtasks across modalities and combines the results into a final response. The table shows the capabilities of the complete system.
+
+| Title | Venue | Date | Code | Modalities | Cross(Omni)-modal<br>Understanding | Cross(Omni)-modal<br>Generation |
+| :---- | :---: | :--: | :--: | :--------: | :-------------------------------: | :----------------------------: |
+| [**Agent-Omni: Test-Time Multimodal Reasoning via Model Coordination for Understanding Anything**](https://arxiv.org/abs/2511.02834) <br> | arXiv | 2025-11-04 | [GitHub](https://github.com/huawei-lin/Agent-Omni) | Visual/Audio/Text<br>➜Text | ✅ | ❌ |
 
 # 🧪Cross-Modality Benchmark
 
