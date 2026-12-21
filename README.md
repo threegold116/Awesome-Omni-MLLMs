@@ -391,6 +391,7 @@ Omni-MLLM: The MLLMs which can handle more than 2 extra-linguistic modalities.
 
 | Title | Name | Date | Download | Modality |
 | :---- | :--: | :--: | :------: | :-----: |
+| [**AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?**](https://arxiv.org/abs/2612.30293) <br> | AICC Bench | 2026-12-18 | [Huggingface](https://huggingface.co/datasets/sungguk/aicc-bench) | Speech,<br>Text |
 | [**Spatial-Omni: Spatial Audio Understanding Integration in Multimodal LLMs via FOA Encoding**](https://arxiv.org/abs/2606.10738) <br> | SO-Bench | 2026-06-09 | [Github](https://github.com/dieKarotte/Spatial-Omni) | Spatial Audio,<br>Text |
 
 ## 🔄Any2Any Benchmark
